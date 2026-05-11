@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: UiTable Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: UiTable
+  m_TableCollectionNameGuidString: 329257b86a2d6c240bb2f63dcc8555ed
+  m_Entries:
+  - m_Id: 2042013212672
+    m_Key: UI_OPEN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2125408559104
+    m_Key: UI_CLOSE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2506792427520
+    m_Key: UI_START_ENCOUNTER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4929663905882112
+    m_Key: UI_START_JOB
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5073476926365696
+    m_Key: UI_CONFIRM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10332491239448576
+    m_Key: UI_START_GAME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10332493198188544
+    m_Key: UI_QUIT_GAME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10332800988798976
+    m_Key: UI_OPEN_SETTINGS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10351509652430848
+    m_Key: UI_CHAOS_LEVEL_LOW
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10351510990413824
+    m_Key: UI_CHAOS_LEVEL_MEDIUM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10351512236122112
+    m_Key: UI_CHAOS_LEVEL_HIGH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10351514383605760
+    m_Key: UI_CHAOS_LEVEL_EXTREME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10351515692228608
+    m_Key: UI_CHAOS_LEVEL_DOOMSDAY
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 9023694384518136028
+  references:
+    version: 2
+    RefIds:
+    - rid: 9023694384518136028
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1775893300929

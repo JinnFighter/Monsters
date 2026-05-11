@@ -1,0 +1,1 @@
+Sheriff is an indie detective text quest where you play as the newly appointed sheriff in a city full of mysteries, politics and blood.

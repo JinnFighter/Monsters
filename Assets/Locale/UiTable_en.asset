@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UiTable_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 329257b86a2d6c240bb2f63dcc8555ed, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 2042013212672
+    m_Localized: Open
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2125408559104
+    m_Localized: Close
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2506792427520
+    m_Localized: Start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4929663905882112
+    m_Localized: Start Job
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5073476926365696
+    m_Localized: Confirm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10332491239448576
+    m_Localized: Start Game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10332493198188544
+    m_Localized: Quit Game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10332800988798976
+    m_Localized: Settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10351509652430848
+    m_Localized: 'Chaos: low'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10351510990413824
+    m_Localized: 'Chaos: medium'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10351512236122112
+    m_Localized: 'Chaos: high'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10351514383605760
+    m_Localized: 'Chaos: extreme'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10351515692228608
+    m_Localized: 'Chaos: doomsday'
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,28 @@
+{
+    "name": "Init",
+    "rootNamespace": "",
+    "references": [
+        "GUID:24f9e070c11c7cc4292d380062b996a1",
+        "GUID:281e1a6c781423c45aef7f2740074cf0",
+        "GUID:f6c2709ba6658d24eb52d1c99b835326",
+        "GUID:b0214a6008ed146ff8f122a6a9c2f6cc",
+        "GUID:f51ebe6a0ceec4240a699833d6309b23",
+        "GUID:b8e24fd1eb19b4226afebb2810e3c19b",
+        "GUID:8f2f1ed57e17cac41a7523c41f25f43a",
+        "GUID:ee030b031bc82a8409e58367a12e549f",
+        "GUID:7d258fae18ba9ad4e821a02a24a53924",
+        "GUID:34aa492b82754644eac2f903cd496268",
+        "GUID:a2ea179a74a43eb4698901213636dc72",
+        "GUID:bb2b36e553b3dcb4f83b3babae58fa1a",
+        "GUID:c044becf088482394bc625a7dd2480eb"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
